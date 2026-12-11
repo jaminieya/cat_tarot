@@ -1,0 +1,478 @@
+{
+  "deck": "Rider-Waite-Smith",
+  "count": 78,
+  "cards": [
+    {
+      "id": "major_00", "name": "The Fool", "arcana": "major", "suit": null, "number": 0, "rank": null,
+      "element": "Air", "astrology": "Uranus", "image": "major_00_the_fool.jpg",
+      "keywords": { "upright": ["beginnings", "innocence", "spontaneity", "free spirit"], "reversed": ["recklessness", "naivety", "hesitation", "risk-taking"] },
+      "meaning": { "upright": "A leap of faith into a new journey with an open heart and no fear of the unknown.", "reversed": "Carelessness or holding back; acting without thinking, or being too afraid to begin." }
+    },
+    {
+      "id": "major_01", "name": "The Magician", "arcana": "major", "suit": null, "number": 1, "rank": null,
+      "element": "Air", "astrology": "Mercury", "image": "major_01_the_magician.jpg",
+      "keywords": { "upright": ["manifestation", "willpower", "skill", "resourcefulness"], "reversed": ["manipulation", "untapped talent", "trickery", "poor planning"] },
+      "meaning": { "upright": "You have every tool you need; focus your will and turn ideas into reality.", "reversed": "Talent is wasted or misused; beware deception, from others or yourself." }
+    },
+    {
+      "id": "major_02", "name": "The High Priestess", "arcana": "major", "suit": null, "number": 2, "rank": null,
+      "element": "Water", "astrology": "Moon", "image": "major_02_the_high_priestess.jpg",
+      "keywords": { "upright": ["intuition", "mystery", "subconscious", "inner voice"], "reversed": ["secrets", "disconnection from intuition", "withdrawal", "repressed feelings"] },
+      "meaning": { "upright": "Be still and listen inward; hidden knowledge reveals itself through intuition.", "reversed": "You are ignoring your inner voice, or something is being kept hidden." }
+    },
+    {
+      "id": "major_03", "name": "The Empress", "arcana": "major", "suit": null, "number": 3, "rank": null,
+      "element": "Earth", "astrology": "Venus", "image": "major_03_the_empress.jpg",
+      "keywords": { "upright": ["abundance", "nurturing", "fertility", "nature"], "reversed": ["dependence", "smothering", "creative block", "neglect of self"] },
+      "meaning": { "upright": "Growth, comfort, and creativity flourish; nurture yourself and what you love.", "reversed": "Creativity is blocked or care has become smothering; reconnect with self-care." }
+    },
+    {
+      "id": "major_04", "name": "The Emperor", "arcana": "major", "suit": null, "number": 4, "rank": null,
+      "element": "Fire", "astrology": "Aries", "image": "major_04_the_emperor.jpg",
+      "keywords": { "upright": ["authority", "structure", "stability", "leadership"], "reversed": ["tyranny", "rigidity", "lack of discipline", "domination"] },
+      "meaning": { "upright": "Order and discipline build lasting foundations; take charge with steady leadership.", "reversed": "Control has turned rigid or domineering, or structure is missing entirely." }
+    },
+    {
+      "id": "major_05", "name": "The Hierophant", "arcana": "major", "suit": null, "number": 5, "rank": null,
+      "element": "Earth", "astrology": "Taurus", "image": "major_05_the_hierophant.jpg",
+      "keywords": { "upright": ["tradition", "convention", "spiritual guidance", "institutions"], "reversed": ["rebellion", "nonconformity", "new approaches", "challenging the status quo"] },
+      "meaning": { "upright": "Seek wisdom in established traditions, mentors, and shared beliefs.", "reversed": "Breaking from convention to find your own path; question inherited rules." }
+    },
+    {
+      "id": "major_06", "name": "The Lovers", "arcana": "major", "suit": null, "number": 6, "rank": null,
+      "element": "Air", "astrology": "Gemini", "image": "major_06_the_lovers.jpg",
+      "keywords": { "upright": ["love", "harmony", "partnership", "choices"], "reversed": ["disharmony", "imbalance", "misaligned values", "indecision"] },
+      "meaning": { "upright": "A meaningful union or a choice made from the heart and aligned with your values.", "reversed": "Conflict in a relationship or a choice made against your true values." }
+    },
+    {
+      "id": "major_07", "name": "The Chariot", "arcana": "major", "suit": null, "number": 7, "rank": null,
+      "element": "Water", "astrology": "Cancer", "image": "major_07_the_chariot.jpg",
+      "keywords": { "upright": ["determination", "victory", "control", "willpower"], "reversed": ["lack of direction", "aggression", "loss of control", "obstacles"] },
+      "meaning": { "upright": "Harness opposing forces with focus and drive to move decisively toward victory.", "reversed": "Scattered energy or forcing things; you have lost the reins." }
+    },
+    {
+      "id": "major_08", "name": "Strength", "arcana": "major", "suit": null, "number": 8, "rank": null,
+      "element": "Fire", "astrology": "Leo", "image": "major_08_strength.jpg",
+      "keywords": { "upright": ["courage", "compassion", "inner strength", "patience"], "reversed": ["self-doubt", "weakness", "insecurity", "raw emotion"] },
+      "meaning": { "upright": "Gentle courage and patience tame what brute force cannot.", "reversed": "Self-doubt or unchecked emotion undermines your inner power." }
+    },
+    {
+      "id": "major_09", "name": "The Hermit", "arcana": "major", "suit": null, "number": 9, "rank": null,
+      "element": "Earth", "astrology": "Virgo", "image": "major_09_the_hermit.jpg",
+      "keywords": { "upright": ["introspection", "solitude", "inner guidance", "soul-searching"], "reversed": ["isolation", "loneliness", "withdrawal", "being lost"] },
+      "meaning": { "upright": "Step back from the noise and seek answers within; wisdom comes in solitude.", "reversed": "Solitude has become isolation; it may be time to return to others." }
+    },
+    {
+      "id": "major_10", "name": "Wheel of Fortune", "arcana": "major", "suit": null, "number": 10, "rank": null,
+      "element": "Fire", "astrology": "Jupiter", "image": "major_10_wheel_of_fortune.jpg",
+      "keywords": { "upright": ["cycles", "fate", "turning point", "good luck"], "reversed": ["bad luck", "resisting change", "setbacks", "breaking cycles"] },
+      "meaning": { "upright": "The wheel turns; a fateful change or lucky break arrives.", "reversed": "An unwelcome turn or a repeating pattern; resist less and adapt." }
+    },
+    {
+      "id": "major_11", "name": "Justice", "arcana": "major", "suit": null, "number": 11, "rank": null,
+      "element": "Air", "astrology": "Libra", "image": "major_11_justice.jpg",
+      "keywords": { "upright": ["fairness", "truth", "cause and effect", "law"], "reversed": ["unfairness", "dishonesty", "lack of accountability", "bias"] },
+      "meaning": { "upright": "Truth and fairness prevail; actions meet their just consequences.", "reversed": "Injustice, avoidance of responsibility, or a biased judgment." }
+    },
+    {
+      "id": "major_12", "name": "The Hanged Man", "arcana": "major", "suit": null, "number": 12, "rank": null,
+      "element": "Water", "astrology": "Neptune", "image": "major_12_the_hanged_man.jpg",
+      "keywords": { "upright": ["surrender", "pause", "new perspective", "letting go"], "reversed": ["stalling", "resistance", "indecision", "needless sacrifice"] },
+      "meaning": { "upright": "Pause and surrender control; seeing things differently brings insight.", "reversed": "Stuck in limbo, resisting a needed pause, or sacrificing for nothing." }
+    },
+    {
+      "id": "major_13", "name": "Death", "arcana": "major", "suit": null, "number": 13, "rank": null,
+      "element": "Water", "astrology": "Scorpio", "image": "major_13_death.jpg",
+      "keywords": { "upright": ["endings", "transformation", "transition", "release"], "reversed": ["resisting change", "stagnation", "fear of endings", "inability to move on"] },
+      "meaning": { "upright": "One chapter closes so another can begin; transformation through release.", "reversed": "Clinging to what is over keeps you from renewal." }
+    },
+    {
+      "id": "major_14", "name": "Temperance", "arcana": "major", "suit": null, "number": 14, "rank": null,
+      "element": "Fire", "astrology": "Sagittarius", "image": "major_14_temperance.jpg",
+      "keywords": { "upright": ["balance", "moderation", "patience", "purpose"], "reversed": ["imbalance", "excess", "impatience", "discord"] },
+      "meaning": { "upright": "Blend opposites with patience; the middle path brings harmony.", "reversed": "Excess or haste has thrown things off balance." }
+    },
+    {
+      "id": "major_15", "name": "The Devil", "arcana": "major", "suit": null, "number": 15, "rank": null,
+      "element": "Earth", "astrology": "Capricorn", "image": "major_15_the_devil.jpg",
+      "keywords": { "upright": ["bondage", "addiction", "materialism", "shadow self"], "reversed": ["release", "breaking free", "reclaiming power", "detachment"] },
+      "meaning": { "upright": "Unhealthy attachments or temptations hold you; the chains are looser than they seem.", "reversed": "Breaking free from restriction and reclaiming your power." }
+    },
+    {
+      "id": "major_16", "name": "The Tower", "arcana": "major", "suit": null, "number": 16, "rank": null,
+      "element": "Fire", "astrology": "Mars", "image": "major_16_the_tower.jpg",
+      "keywords": { "upright": ["sudden change", "upheaval", "revelation", "chaos"], "reversed": ["averting disaster", "fear of change", "delayed collapse", "personal transformation"] },
+      "meaning": { "upright": "False structures collapse suddenly, clearing the way for truth.", "reversed": "Avoiding an inevitable upheaval only delays it; change may be internal." }
+    },
+    {
+      "id": "major_17", "name": "The Star", "arcana": "major", "suit": null, "number": 17, "rank": null,
+      "element": "Air", "astrology": "Aquarius", "image": "major_17_the_star.jpg",
+      "keywords": { "upright": ["hope", "renewal", "inspiration", "serenity"], "reversed": ["despair", "lack of faith", "discouragement", "disconnection"] },
+      "meaning": { "upright": "After the storm comes healing; hope and inspiration are renewed.", "reversed": "Hope feels distant; reconnect with what gives you faith." }
+    },
+    {
+      "id": "major_18", "name": "The Moon", "arcana": "major", "suit": null, "number": 18, "rank": null,
+      "element": "Water", "astrology": "Pisces", "image": "major_18_the_moon.jpg",
+      "keywords": { "upright": ["illusion", "fear", "intuition", "uncertainty"], "reversed": ["clarity", "released fear", "truth revealed", "confusion lifting"] },
+      "meaning": { "upright": "Not everything is as it seems; navigate uncertainty by intuition.", "reversed": "Illusions fade and fears lose their grip as the truth emerges." }
+    },
+    {
+      "id": "major_19", "name": "The Sun", "arcana": "major", "suit": null, "number": 19, "rank": null,
+      "element": "Fire", "astrology": "Sun", "image": "major_19_the_sun.jpg",
+      "keywords": { "upright": ["joy", "success", "vitality", "positivity"], "reversed": ["temporary sadness", "overconfidence", "dimmed enthusiasm", "delays"] },
+      "meaning": { "upright": "Warmth, success, and joy; everything is illuminated and alive.", "reversed": "Joy is clouded or delayed, but the light has not gone out." }
+    },
+    {
+      "id": "major_20", "name": "Judgement", "arcana": "major", "suit": null, "number": 20, "rank": null,
+      "element": "Fire", "astrology": "Pluto", "image": "major_20_judgement.jpg",
+      "keywords": { "upright": ["rebirth", "awakening", "reckoning", "inner calling"], "reversed": ["self-doubt", "harsh self-judgment", "ignoring the call", "regret"] },
+      "meaning": { "upright": "A moment of awakening; answer your calling and rise renewed.", "reversed": "Self-criticism or fear keeps you from heeding your calling." }
+    },
+    {
+      "id": "major_21", "name": "The World", "arcana": "major", "suit": null, "number": 21, "rank": null,
+      "element": "Earth", "astrology": "Saturn", "image": "major_21_the_world.jpg",
+      "keywords": { "upright": ["completion", "fulfillment", "integration", "travel"], "reversed": ["incompletion", "lack of closure", "shortcuts", "delays"] },
+      "meaning": { "upright": "A cycle is complete; wholeness, achievement, and celebration.", "reversed": "Something is left unfinished; seek closure before moving on." }
+    },
+
+    {
+      "id": "wands_01", "name": "Ace of Wands", "arcana": "minor", "suit": "wands", "number": 1, "rank": "ace",
+      "element": "Fire", "astrology": null, "image": "wands_01.jpg",
+      "keywords": { "upright": ["inspiration", "new venture", "creative spark", "potential"], "reversed": ["delays", "lack of motivation", "false start", "blocked creativity"] },
+      "meaning": { "upright": "A burst of inspiration and energy signals an exciting new beginning.", "reversed": "The spark is there but stalled; motivation or timing is off." }
+    },
+    {
+      "id": "wands_02", "name": "Two of Wands", "arcana": "minor", "suit": "wands", "number": 2, "rank": "two",
+      "element": "Fire", "astrology": null, "image": "wands_02.jpg",
+      "keywords": { "upright": ["planning", "future vision", "decisions", "discovery"], "reversed": ["fear of the unknown", "poor planning", "playing it safe", "indecision"] },
+      "meaning": { "upright": "With the world in your hands, plan boldly for what lies ahead.", "reversed": "Fear of leaving the familiar keeps your plans from taking shape." }
+    },
+    {
+      "id": "wands_03", "name": "Three of Wands", "arcana": "minor", "suit": "wands", "number": 3, "rank": "three",
+      "element": "Fire", "astrology": null, "image": "wands_03.jpg",
+      "keywords": { "upright": ["expansion", "foresight", "progress", "opportunity abroad"], "reversed": ["obstacles", "delays", "frustration", "limited vision"] },
+      "meaning": { "upright": "Your efforts are underway and new horizons are opening.", "reversed": "Plans hit delays or fall short of expectations." }
+    },
+    {
+      "id": "wands_04", "name": "Four of Wands", "arcana": "minor", "suit": "wands", "number": 4, "rank": "four",
+      "element": "Fire", "astrology": null, "image": "wands_04.jpg",
+      "keywords": { "upright": ["celebration", "home", "harmony", "milestone"], "reversed": ["instability", "conflict at home", "cancelled plans", "transition"] },
+      "meaning": { "upright": "A joyful celebration of stability, home, and community.", "reversed": "Tension at home or a celebration that does not go as planned." }
+    },
+    {
+      "id": "wands_05", "name": "Five of Wands", "arcana": "minor", "suit": "wands", "number": 5, "rank": "five",
+      "element": "Fire", "astrology": null, "image": "wands_05.jpg",
+      "keywords": { "upright": ["competition", "conflict", "rivalry", "tension"], "reversed": ["avoiding conflict", "resolution", "inner conflict", "cooperation"] },
+      "meaning": { "upright": "Clashing egos and competing ideas create chaotic but energizing struggle.", "reversed": "Conflict is ending or being avoided; seek common ground." }
+    },
+    {
+      "id": "wands_06", "name": "Six of Wands", "arcana": "minor", "suit": "wands", "number": 6, "rank": "six",
+      "element": "Fire", "astrology": null, "image": "wands_06.jpg",
+      "keywords": { "upright": ["victory", "recognition", "success", "confidence"], "reversed": ["ego", "fall from grace", "lack of recognition", "self-doubt"] },
+      "meaning": { "upright": "Public success and well-earned recognition.", "reversed": "Recognition is withheld, or pride comes before a fall." }
+    },
+    {
+      "id": "wands_07", "name": "Seven of Wands", "arcana": "minor", "suit": "wands", "number": 7, "rank": "seven",
+      "element": "Fire", "astrology": null, "image": "wands_07.jpg",
+      "keywords": { "upright": ["defense", "perseverance", "standing your ground", "challenge"], "reversed": ["overwhelm", "giving up", "exhaustion", "defensiveness"] },
+      "meaning": { "upright": "Hold your position against challengers; your conviction is your strength.", "reversed": "You feel overwhelmed and tempted to yield." }
+    },
+    {
+      "id": "wands_08", "name": "Eight of Wands", "arcana": "minor", "suit": "wands", "number": 8, "rank": "eight",
+      "element": "Fire", "astrology": null, "image": "wands_08.jpg",
+      "keywords": { "upright": ["speed", "movement", "swift action", "news"], "reversed": ["delays", "frustration", "haste", "waiting"] },
+      "meaning": { "upright": "Things move quickly; news arrives and momentum builds.", "reversed": "Delays or rushing leads to mistakes; slow down." }
+    },
+    {
+      "id": "wands_09", "name": "Nine of Wands", "arcana": "minor", "suit": "wands", "number": 9, "rank": "nine",
+      "element": "Fire", "astrology": null, "image": "wands_09.jpg",
+      "keywords": { "upright": ["resilience", "persistence", "last stand", "boundaries"], "reversed": ["fatigue", "paranoia", "giving up", "burnout"] },
+      "meaning": { "upright": "Battle-worn but standing; one final push and you're through.", "reversed": "Exhaustion and suspicion wear you down; rest before you break." }
+    },
+    {
+      "id": "wands_10", "name": "Ten of Wands", "arcana": "minor", "suit": "wands", "number": 10, "rank": "ten",
+      "element": "Fire", "astrology": null, "image": "wands_10.jpg",
+      "keywords": { "upright": ["burden", "responsibility", "overload", "hard work"], "reversed": ["delegating", "release", "collapse", "letting go"] },
+      "meaning": { "upright": "You are carrying too much; the goal is near but the load is heavy.", "reversed": "Time to put down burdens that aren't yours to carry." }
+    },
+    {
+      "id": "wands_11", "name": "Page of Wands", "arcana": "minor", "suit": "wands", "number": 11, "rank": "page",
+      "element": "Fire", "astrology": null, "image": "wands_11.jpg",
+      "keywords": { "upright": ["enthusiasm", "exploration", "discovery", "free spirit"], "reversed": ["lack of direction", "procrastination", "impatience", "creative block"] },
+      "meaning": { "upright": "Curious, eager energy and exciting news about a new idea.", "reversed": "Enthusiasm without follow-through; ideas that go nowhere." }
+    },
+    {
+      "id": "wands_12", "name": "Knight of Wands", "arcana": "minor", "suit": "wands", "number": 12, "rank": "knight",
+      "element": "Fire", "astrology": null, "image": "wands_12.jpg",
+      "keywords": { "upright": ["action", "adventure", "passion", "impulsiveness"], "reversed": ["recklessness", "haste", "scattered energy", "frustration"] },
+      "meaning": { "upright": "Charge ahead with passion and fearless energy.", "reversed": "Impulsiveness causes trouble; energy burns out fast." }
+    },
+    {
+      "id": "wands_13", "name": "Queen of Wands", "arcana": "minor", "suit": "wands", "number": 13, "rank": "queen",
+      "element": "Fire", "astrology": null, "image": "wands_13.jpg",
+      "keywords": { "upright": ["confidence", "courage", "warmth", "determination"], "reversed": ["jealousy", "insecurity", "demanding", "self-centered"] },
+      "meaning": { "upright": "Radiant confidence and warmth that inspires others.", "reversed": "Insecurity shows up as jealousy or a need for control." }
+    },
+    {
+      "id": "wands_14", "name": "King of Wands", "arcana": "minor", "suit": "wands", "number": 14, "rank": "king",
+      "element": "Fire", "astrology": null, "image": "wands_14.jpg",
+      "keywords": { "upright": ["visionary", "leadership", "entrepreneur", "boldness"], "reversed": ["impulsive", "overbearing", "unrealistic expectations", "arrogance"] },
+      "meaning": { "upright": "A bold visionary who leads by example and turns vision into action.", "reversed": "Leadership turns domineering or rash." }
+    },
+
+    {
+      "id": "cups_01", "name": "Ace of Cups", "arcana": "minor", "suit": "cups", "number": 1, "rank": "ace",
+      "element": "Water", "astrology": null, "image": "cups_01.jpg",
+      "keywords": { "upright": ["new love", "compassion", "emotional awakening", "creativity"], "reversed": ["blocked emotions", "emptiness", "repressed feelings", "self-love needed"] },
+      "meaning": { "upright": "An overflowing heart; new love, intimacy, or emotional renewal.", "reversed": "Feelings are bottled up or the heart feels empty." }
+    },
+    {
+      "id": "cups_02", "name": "Two of Cups", "arcana": "minor", "suit": "cups", "number": 2, "rank": "two",
+      "element": "Water", "astrology": null, "image": "cups_02.jpg",
+      "keywords": { "upright": ["partnership", "mutual attraction", "unity", "connection"], "reversed": ["breakup", "imbalance", "miscommunication", "tension"] },
+      "meaning": { "upright": "A balanced, mutual connection between two people.", "reversed": "A relationship falls out of balance or harmony breaks." }
+    },
+    {
+      "id": "cups_03", "name": "Three of Cups", "arcana": "minor", "suit": "cups", "number": 3, "rank": "three",
+      "element": "Water", "astrology": null, "image": "cups_03.jpg",
+      "keywords": { "upright": ["friendship", "celebration", "community", "joy"], "reversed": ["overindulgence", "gossip", "isolation", "third party"] },
+      "meaning": { "upright": "Joyful gatherings with friends; celebrate together.", "reversed": "Too much partying, gossip, or feeling left out." }
+    },
+    {
+      "id": "cups_04", "name": "Four of Cups", "arcana": "minor", "suit": "cups", "number": 4, "rank": "four",
+      "element": "Water", "astrology": null, "image": "cups_04.jpg",
+      "keywords": { "upright": ["apathy", "contemplation", "discontent", "missed opportunity"], "reversed": ["renewed interest", "acceptance", "awareness", "moving on"] },
+      "meaning": { "upright": "Lost in discontent, you may overlook an offer in front of you.", "reversed": "Emerging from apathy and ready to engage again." }
+    },
+    {
+      "id": "cups_05", "name": "Five of Cups", "arcana": "minor", "suit": "cups", "number": 5, "rank": "five",
+      "element": "Water", "astrology": null, "image": "cups_05.jpg",
+      "keywords": { "upright": ["grief", "loss", "regret", "disappointment"], "reversed": ["acceptance", "healing", "moving on", "forgiveness"] },
+      "meaning": { "upright": "Mourning what was lost while forgetting what remains.", "reversed": "Turning toward what remains; healing has begun." }
+    },
+    {
+      "id": "cups_06", "name": "Six of Cups", "arcana": "minor", "suit": "cups", "number": 6, "rank": "six",
+      "element": "Water", "astrology": null, "image": "cups_06.jpg",
+      "keywords": { "upright": ["nostalgia", "childhood", "innocence", "reunion"], "reversed": ["stuck in the past", "unrealistic memories", "leaving home", "moving forward"] },
+      "meaning": { "upright": "Sweet memories, kindness, and reconnecting with the past.", "reversed": "Living in the past prevents you from growing." }
+    },
+    {
+      "id": "cups_07", "name": "Seven of Cups", "arcana": "minor", "suit": "cups", "number": 7, "rank": "seven",
+      "element": "Water", "astrology": null, "image": "cups_07.jpg",
+      "keywords": { "upright": ["choices", "illusion", "fantasy", "wishful thinking"], "reversed": ["clarity", "decisiveness", "reality check", "focus"] },
+      "meaning": { "upright": "Many tempting options, but not all are real; choose wisely.", "reversed": "Illusions fade and you can see which option is real." }
+    },
+    {
+      "id": "cups_08", "name": "Eight of Cups", "arcana": "minor", "suit": "cups", "number": 8, "rank": "eight",
+      "element": "Water", "astrology": null, "image": "cups_08.jpg",
+      "keywords": { "upright": ["walking away", "disillusionment", "seeking more", "withdrawal"], "reversed": ["fear of change", "aimless drifting", "staying too long", "avoidance"] },
+      "meaning": { "upright": "Leaving behind what no longer fulfills you to search for deeper meaning.", "reversed": "Afraid to leave, or drifting without purpose." }
+    },
+    {
+      "id": "cups_09", "name": "Nine of Cups", "arcana": "minor", "suit": "cups", "number": 9, "rank": "nine",
+      "element": "Water", "astrology": null, "image": "cups_09.jpg",
+      "keywords": { "upright": ["contentment", "wish fulfilled", "satisfaction", "gratitude"], "reversed": ["dissatisfaction", "greed", "smugness", "unfulfilled wishes"] },
+      "meaning": { "upright": "The wish card; satisfaction and emotional contentment.", "reversed": "Getting what you wanted didn't satisfy, or wishes fall short." }
+    },
+    {
+      "id": "cups_10", "name": "Ten of Cups", "arcana": "minor", "suit": "cups", "number": 10, "rank": "ten",
+      "element": "Water", "astrology": null, "image": "cups_10.jpg",
+      "keywords": { "upright": ["harmony", "family", "happiness", "alignment"], "reversed": ["broken family", "disconnection", "misaligned values", "domestic conflict"] },
+      "meaning": { "upright": "Lasting happiness, loving relationships, and a harmonious home.", "reversed": "Disharmony at home or a gap between the ideal and reality." }
+    },
+    {
+      "id": "cups_11", "name": "Page of Cups", "arcana": "minor", "suit": "cups", "number": 11, "rank": "page",
+      "element": "Water", "astrology": null, "image": "cups_11.jpg",
+      "keywords": { "upright": ["creative opportunity", "curiosity", "intuitive message", "sensitivity"], "reversed": ["emotional immaturity", "creative block", "escapism", "insecurity"] },
+      "meaning": { "upright": "A gentle surprise, creative idea, or message from the heart.", "reversed": "Emotional immaturity or daydreaming without action." }
+    },
+    {
+      "id": "cups_12", "name": "Knight of Cups", "arcana": "minor", "suit": "cups", "number": 12, "rank": "knight",
+      "element": "Water", "astrology": null, "image": "cups_12.jpg",
+      "keywords": { "upright": ["romance", "charm", "idealism", "following the heart"], "reversed": ["moodiness", "unrealistic", "jealousy", "disappointment"] },
+      "meaning": { "upright": "A romantic invitation or offer; follow your heart.", "reversed": "Moodiness or promises that sound better than they are." }
+    },
+    {
+      "id": "cups_13", "name": "Queen of Cups", "arcana": "minor", "suit": "cups", "number": 13, "rank": "queen",
+      "element": "Water", "astrology": null, "image": "cups_13.jpg",
+      "keywords": { "upright": ["compassion", "empathy", "intuition", "emotional security"], "reversed": ["codependency", "emotional overwhelm", "martyrdom", "insecurity"] },
+      "meaning": { "upright": "Deep empathy and emotional wisdom; a caring, intuitive presence.", "reversed": "Absorbing others' emotions at your own expense." }
+    },
+    {
+      "id": "cups_14", "name": "King of Cups", "arcana": "minor", "suit": "cups", "number": 14, "rank": "king",
+      "element": "Water", "astrology": null, "image": "cups_14.jpg",
+      "keywords": { "upright": ["emotional balance", "diplomacy", "calm", "generosity"], "reversed": ["manipulation", "moodiness", "coldness", "emotional volatility"] },
+      "meaning": { "upright": "Emotional maturity; calm and compassionate under pressure.", "reversed": "Emotions are suppressed or used to manipulate." }
+    },
+
+    {
+      "id": "swords_01", "name": "Ace of Swords", "arcana": "minor", "suit": "swords", "number": 1, "rank": "ace",
+      "element": "Air", "astrology": null, "image": "swords_01.jpg",
+      "keywords": { "upright": ["clarity", "breakthrough", "truth", "new idea"], "reversed": ["confusion", "miscommunication", "clouded judgment", "chaos"] },
+      "meaning": { "upright": "A breakthrough of mental clarity; the truth cuts through.", "reversed": "Confused thinking or a truth that is twisted." }
+    },
+    {
+      "id": "swords_02", "name": "Two of Swords", "arcana": "minor", "suit": "swords", "number": 2, "rank": "two",
+      "element": "Air", "astrology": null, "image": "swords_02.jpg",
+      "keywords": { "upright": ["indecision", "stalemate", "avoidance", "difficult choice"], "reversed": ["information overload", "confusion", "lesser of two evils", "decision made"] },
+      "meaning": { "upright": "Stuck between choices with eyes closed; avoiding a decision.", "reversed": "Overwhelmed by options, or finally forced to choose." }
+    },
+    {
+      "id": "swords_03", "name": "Three of Swords", "arcana": "minor", "suit": "swords", "number": 3, "rank": "three",
+      "element": "Air", "astrology": null, "image": "swords_03.jpg",
+      "keywords": { "upright": ["heartbreak", "grief", "sorrow", "painful truth"], "reversed": ["recovery", "forgiveness", "releasing pain", "optimism"] },
+      "meaning": { "upright": "Heartbreak and painful truth; let yourself grieve.", "reversed": "Healing from sorrow and letting the pain go." }
+    },
+    {
+      "id": "swords_04", "name": "Four of Swords", "arcana": "minor", "suit": "swords", "number": 4, "rank": "four",
+      "element": "Air", "astrology": null, "image": "swords_04.jpg",
+      "keywords": { "upright": ["rest", "recovery", "contemplation", "retreat"], "reversed": ["restlessness", "burnout", "stagnation", "reawakening"] },
+      "meaning": { "upright": "Rest and recover before the next challenge.", "reversed": "Ignoring the need for rest, or ready to rise again." }
+    },
+    {
+      "id": "swords_05", "name": "Five of Swords", "arcana": "minor", "suit": "swords", "number": 5, "rank": "five",
+      "element": "Air", "astrology": null, "image": "swords_05.jpg",
+      "keywords": { "upright": ["conflict", "hollow victory", "betrayal", "winning at all costs"], "reversed": ["reconciliation", "making amends", "regret", "moving on"] },
+      "meaning": { "upright": "A win that costs more than it is worth; tension and defeat.", "reversed": "Desire to make peace after conflict." }
+    },
+    {
+      "id": "swords_06", "name": "Six of Swords", "arcana": "minor", "suit": "swords", "number": 6, "rank": "six",
+      "element": "Air", "astrology": null, "image": "swords_06.jpg",
+      "keywords": { "upright": ["transition", "moving on", "leaving behind", "calmer waters"], "reversed": ["resistance to change", "unfinished business", "emotional baggage", "stuck"] },
+      "meaning": { "upright": "Leaving troubles behind and heading toward calmer waters.", "reversed": "Unable to move on; baggage holds you back." }
+    },
+    {
+      "id": "swords_07", "name": "Seven of Swords", "arcana": "minor", "suit": "swords", "number": 7, "rank": "seven",
+      "element": "Air", "astrology": null, "image": "swords_07.jpg",
+      "keywords": { "upright": ["deception", "strategy", "stealth", "getting away with something"], "reversed": ["confession", "conscience", "getting caught", "coming clean"] },
+      "meaning": { "upright": "Someone is acting in secret; use cunning but beware of deceit.", "reversed": "Secrets come out; time to come clean." }
+    },
+    {
+      "id": "swords_08", "name": "Eight of Swords", "arcana": "minor", "suit": "swords", "number": 8, "rank": "eight",
+      "element": "Air", "astrology": null, "image": "swords_08.jpg",
+      "keywords": { "upright": ["restriction", "self-imposed limits", "victim mentality", "feeling trapped"], "reversed": ["self-acceptance", "release", "new perspective", "freedom"] },
+      "meaning": { "upright": "You feel trapped, but the bindings are mostly in your mind.", "reversed": "Freeing yourself from limiting beliefs." }
+    },
+    {
+      "id": "swords_09", "name": "Nine of Swords", "arcana": "minor", "suit": "swords", "number": 9, "rank": "nine",
+      "element": "Air", "astrology": null, "image": "swords_09.jpg",
+      "keywords": { "upright": ["anxiety", "worry", "nightmares", "despair"], "reversed": ["hope", "reaching out", "recovery", "releasing worry"] },
+      "meaning": { "upright": "Sleepless worry and anxiety; fears loom larger at night.", "reversed": "The worst fears are fading; reach out for support." }
+    },
+    {
+      "id": "swords_10", "name": "Ten of Swords", "arcana": "minor", "suit": "swords", "number": 10, "rank": "ten",
+      "element": "Air", "astrology": null, "image": "swords_10.jpg",
+      "keywords": { "upright": ["painful ending", "rock bottom", "betrayal", "crisis"], "reversed": ["recovery", "regeneration", "resisting the end", "survival"] },
+      "meaning": { "upright": "Rock bottom; a painful ending, but it can get no worse.", "reversed": "Recovering from disaster, or refusing to let it end." }
+    },
+    {
+      "id": "swords_11", "name": "Page of Swords", "arcana": "minor", "suit": "swords", "number": 11, "rank": "page",
+      "element": "Air", "astrology": null, "image": "swords_11.jpg",
+      "keywords": { "upright": ["curiosity", "new ideas", "vigilance", "communication"], "reversed": ["gossip", "all talk", "hastiness", "defensiveness"] },
+      "meaning": { "upright": "A sharp, curious mind eager for knowledge and truth.", "reversed": "Talk without action, or careless, cutting words." }
+    },
+    {
+      "id": "swords_12", "name": "Knight of Swords", "arcana": "minor", "suit": "swords", "number": 12, "rank": "knight",
+      "element": "Air", "astrology": null, "image": "swords_12.jpg",
+      "keywords": { "upright": ["ambition", "fast thinking", "assertiveness", "drive"], "reversed": ["recklessness", "impatience", "aggression", "burnout"] },
+      "meaning": { "upright": "Racing forward with determined, focused ambition.", "reversed": "Rushing in without thinking; collateral damage." }
+    },
+    {
+      "id": "swords_13", "name": "Queen of Swords", "arcana": "minor", "suit": "swords", "number": 13, "rank": "queen",
+      "element": "Air", "astrology": null, "image": "swords_13.jpg",
+      "keywords": { "upright": ["clarity", "independence", "honesty", "perception"], "reversed": ["coldness", "bitterness", "harshness", "cruelty"] },
+      "meaning": { "upright": "Clear-eyed honesty and independent judgment.", "reversed": "Truth delivered without compassion; bitterness." }
+    },
+    {
+      "id": "swords_14", "name": "King of Swords", "arcana": "minor", "suit": "swords", "number": 14, "rank": "king",
+      "element": "Air", "astrology": null, "image": "swords_14.jpg",
+      "keywords": { "upright": ["intellect", "authority", "truth", "logic"], "reversed": ["manipulation", "abuse of power", "tyranny", "cold judgment"] },
+      "meaning": { "upright": "Rational authority and fair, principled judgment.", "reversed": "Intellect used to control or deceive." }
+    },
+
+    {
+      "id": "pentacles_01", "name": "Ace of Pentacles", "arcana": "minor", "suit": "pentacles", "number": 1, "rank": "ace",
+      "element": "Earth", "astrology": null, "image": "pentacles_01.jpg",
+      "keywords": { "upright": ["opportunity", "prosperity", "new venture", "manifestation"], "reversed": ["missed opportunity", "poor planning", "scarcity", "bad investment"] },
+      "meaning": { "upright": "A tangible new opportunity for wealth, health, or security.", "reversed": "An opportunity slips away through poor planning." }
+    },
+    {
+      "id": "pentacles_02", "name": "Two of Pentacles", "arcana": "minor", "suit": "pentacles", "number": 2, "rank": "two",
+      "element": "Earth", "astrology": null, "image": "pentacles_02.jpg",
+      "keywords": { "upright": ["balance", "adaptability", "juggling priorities", "flexibility"], "reversed": ["overwhelm", "disorganization", "overcommitment", "imbalance"] },
+      "meaning": { "upright": "Juggling demands with grace and adaptability.", "reversed": "Too many balls in the air; something will drop." }
+    },
+    {
+      "id": "pentacles_03", "name": "Three of Pentacles", "arcana": "minor", "suit": "pentacles", "number": 3, "rank": "three",
+      "element": "Earth", "astrology": null, "image": "pentacles_03.jpg",
+      "keywords": { "upright": ["teamwork", "collaboration", "craftsmanship", "learning"], "reversed": ["disharmony", "poor teamwork", "misalignment", "working alone"] },
+      "meaning": { "upright": "Skilled collaboration produces quality work.", "reversed": "The team is out of sync; poor cooperation." }
+    },
+    {
+      "id": "pentacles_04", "name": "Four of Pentacles", "arcana": "minor", "suit": "pentacles", "number": 4, "rank": "four",
+      "element": "Earth", "astrology": null, "image": "pentacles_04.jpg",
+      "keywords": { "upright": ["security", "saving", "control", "possessiveness"], "reversed": ["generosity", "letting go", "greed", "financial instability"] },
+      "meaning": { "upright": "Holding tightly to what you have; security through control.", "reversed": "Loosening your grip, or spending recklessly." }
+    },
+    {
+      "id": "pentacles_05", "name": "Five of Pentacles", "arcana": "minor", "suit": "pentacles", "number": 5, "rank": "five",
+      "element": "Earth", "astrology": null, "image": "pentacles_05.jpg",
+      "keywords": { "upright": ["hardship", "poverty", "isolation", "worry"], "reversed": ["recovery", "help received", "improvement", "spiritual renewal"] },
+      "meaning": { "upright": "Hard times and feeling left out in the cold; help is closer than it seems.", "reversed": "The worst is passing; support and recovery arrive." }
+    },
+    {
+      "id": "pentacles_06", "name": "Six of Pentacles", "arcana": "minor", "suit": "pentacles", "number": 6, "rank": "six",
+      "element": "Earth", "astrology": null, "image": "pentacles_06.jpg",
+      "keywords": { "upright": ["generosity", "charity", "sharing", "giving and receiving"], "reversed": ["debt", "strings attached", "selfishness", "one-sided charity"] },
+      "meaning": { "upright": "Giving and receiving in balance; generosity flows.", "reversed": "Gifts with strings attached or an unequal exchange." }
+    },
+    {
+      "id": "pentacles_07", "name": "Seven of Pentacles", "arcana": "minor", "suit": "pentacles", "number": 7, "rank": "seven",
+      "element": "Earth", "astrology": null, "image": "pentacles_07.jpg",
+      "keywords": { "upright": ["patience", "long-term view", "investment", "assessment"], "reversed": ["impatience", "poor returns", "wasted effort", "frustration"] },
+      "meaning": { "upright": "Pause to assess your progress; patient work will pay off.", "reversed": "Effort isn't paying off; reconsider where you invest." }
+    },
+    {
+      "id": "pentacles_08", "name": "Eight of Pentacles", "arcana": "minor", "suit": "pentacles", "number": 8, "rank": "eight",
+      "element": "Earth", "astrology": null, "image": "pentacles_08.jpg",
+      "keywords": { "upright": ["diligence", "skill", "mastery", "apprenticeship"], "reversed": ["perfectionism", "lack of focus", "mediocrity", "cutting corners"] },
+      "meaning": { "upright": "Dedicated practice and attention to detail build mastery.", "reversed": "Work feels tedious; quality slips or perfectionism stalls you." }
+    },
+    {
+      "id": "pentacles_09", "name": "Nine of Pentacles", "arcana": "minor", "suit": "pentacles", "number": 9, "rank": "nine",
+      "element": "Earth", "astrology": null, "image": "pentacles_09.jpg",
+      "keywords": { "upright": ["self-sufficiency", "luxury", "independence", "reward"], "reversed": ["overworking", "financial dependence", "superficiality", "setbacks"] },
+      "meaning": { "upright": "Enjoying the comforts you've earned through independence.", "reversed": "Success built on shaky ground or at too high a cost." }
+    },
+    {
+      "id": "pentacles_10", "name": "Ten of Pentacles", "arcana": "minor", "suit": "pentacles", "number": 10, "rank": "ten",
+      "element": "Earth", "astrology": null, "image": "pentacles_10.jpg",
+      "keywords": { "upright": ["legacy", "wealth", "family", "long-term success"], "reversed": ["family disputes", "financial loss", "instability", "inheritance issues"] },
+      "meaning": { "upright": "Lasting wealth and a legacy shared across generations.", "reversed": "Family or financial foundations become unstable." }
+    },
+    {
+      "id": "pentacles_11", "name": "Page of Pentacles", "arcana": "minor", "suit": "pentacles", "number": 11, "rank": "page",
+      "element": "Earth", "astrology": null, "image": "pentacles_11.jpg",
+      "keywords": { "upright": ["ambition", "study", "new opportunity", "diligence"], "reversed": ["procrastination", "lack of progress", "laziness", "missed lessons"] },
+      "meaning": { "upright": "A studious beginning; a practical opportunity to learn and grow.", "reversed": "Goals without follow-through; distracted from the task." }
+    },
+    {
+      "id": "pentacles_12", "name": "Knight of Pentacles", "arcana": "minor", "suit": "pentacles", "number": 12, "rank": "knight",
+      "element": "Earth", "astrology": null, "image": "pentacles_12.jpg",
+      "keywords": { "upright": ["reliability", "hard work", "routine", "patience"], "reversed": ["stagnation", "boredom", "stubbornness", "laziness"] },
+      "meaning": { "upright": "Slow, steady, and dependable progress.", "reversed": "Routine becomes a rut; stuck from too much caution." }
+    },
+    {
+      "id": "pentacles_13", "name": "Queen of Pentacles", "arcana": "minor", "suit": "pentacles", "number": 13, "rank": "queen",
+      "element": "Earth", "astrology": null, "image": "pentacles_13.jpg",
+      "keywords": { "upright": ["nurturing", "practicality", "abundance", "security"], "reversed": ["work-life imbalance", "smothering", "self-neglect", "materialism"] },
+      "meaning": { "upright": "Practical care that creates a comfortable, abundant life.", "reversed": "Caring for everyone but yourself; imbalance between home and work." }
+    },
+    {
+      "id": "pentacles_14", "name": "King of Pentacles", "arcana": "minor", "suit": "pentacles", "number": 14, "rank": "king",
+      "element": "Earth", "astrology": null, "image": "pentacles_14.jpg",
+      "keywords": { "upright": ["abundance", "prosperity", "security", "discipline"], "reversed": ["greed", "materialism", "stubbornness", "financial ruin"] },
+      "meaning": { "upright": "Material success and security built through discipline.", "reversed": "Obsession with wealth or status; rigid and controlling." }
+    }
+  ]
+}

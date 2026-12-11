@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>별빛 타로</title>
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M32 4 L37 27 L60 32 L37 37 L32 60 L27 37 L4 32 L27 27 Z' fill='%23e6c675'/%3E%3C/svg%3E"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Noto+Serif+KR:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <canvas id="stars" aria-hidden="true"></canvas>
+
+    <header class="topbar">
+      <div class="brand">✦ <span data-i18n="title"></span></div>
+      <button id="lang-btn" class="lang-btn" type="button"></button>
+    </header>
+
+    <main>
+      <section id="intro">
+        <h1 class="title" data-i18n="title"></h1>
+        <p class="subtitle" data-i18n="subtitle"></p>
+        <form id="intro-form" class="intro-form">
+          <label class="field">
+            <span class="field-label" data-i18n="questionLabel"></span>
+            <input id="question" type="text" maxlength="120" autocomplete="off" data-i18n-placeholder="questionPlaceholder" />
+          </label>
+          <fieldset class="field">
+            <legend class="field-label" data-i18n="spreadLabel"></legend>
+            <div id="spread-options" class="spread-options"></div>
+          </fieldset>
+          <label class="toggle">
+            <input id="allow-reversed" type="checkbox" checked />
+            <span data-i18n="reversedToggle"></span>
+          </label>
+          <button class="primary-btn" type="submit" data-i18n="start"></button>
+        </form>
+        <p class="footnote" data-i18n="footer"></p>
+      </section>
+
+      <section id="table" hidden>
+        <p id="status" class="status" aria-live="polite"></p>
+        <div id="stage"></div>
+      </section>
+
+      <section id="reading" hidden></section>
+    </main>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
